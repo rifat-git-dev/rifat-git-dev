@@ -1,16 +1,16 @@
 <img src="assets/portrait.png" align="right" width="290" alt="Md Shahriar Rifat, printed in two inks against a brick wall">
 
-### Assalamu alaikum, I'm Rifat.
+### Hi, I'm Rifat
 
-I build software people in Bangladesh use every day, and I study how machine learning can explain its decisions to the people who have to trust it.
+I'm a full-stack developer and ML researcher from Rajshahi, Bangladesh. I build web and Android apps, and my research is on explainable machine learning for healthcare.
 
-CSE at Bangladesh University, graduating April 2027 (CGPA 3.98, first in class every semester). I live in Rajshahi.
+Final-year CSE student at Bangladesh University (CGPA 3.98).
 
-**Right now**
+**Currently**
 
-- Running [**MasjidBD**](https://masjidbd.vercel.app): 12,978 mosques and madrasas across all 64 districts, on the web and on Android
-- Waiting on review for my first-author paper on explainable dengue triage (Informatics and Health, Elsevier)
-- Writing my thesis on zero-shot vision-language models for satellite images
+- Working on [**MasjidBD**](https://masjidbd.vercel.app), a mosque and prayer-time platform covering all 64 districts
+- First-author paper on dengue triage under review (Informatics and Health, Elsevier)
+- Thesis on vision-language models for satellite images
 
 <br clear="right">
 
@@ -33,9 +33,11 @@ CSE at Bangladesh University, graduating April 2027 (CGPA 3.98, first in class e
 
 #### Research
 
-**Early dengue triage with explainable ML** — nine classifiers on 1,018 real hospital records, with SHAP and LIME so a doctor can see *why* a patient was flagged, not just that they were. Under review.
+**Early dengue triage with explainable ML** (under review)  
+Nine classifiers trained on 1,018 hospital records, with SHAP and LIME to show which values drove each prediction.
 
-**Zero-shot VLMs for remote sensing** — how far Qwen2.5-VL gets on RSVQA without fine-tuning. Undergraduate thesis, ongoing.
+**Zero-shot VLMs for remote sensing** (thesis, ongoing)  
+Testing Qwen2.5-VL on the RSVQA benchmark without fine-tuning.
 
 #### What I reach for
 
